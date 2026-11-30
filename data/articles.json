@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-29T11:27:03+08:00",
+  "updatedAt": "2026-11-30T11:53:29+08:00",
   "sources": [
     {
       "id": "central",
       "name": "中區國稅局",
       "url": "https://www.ntbca.gov.tw/Rss/3c844e426e9c4b5ebcaaa18694d7e230",
       "status": "ok",
-      "count": 77,
-      "lastSuccess": "2026-11-29T11:27:03+08:00"
+      "count": 75,
+      "lastSuccess": "2026-11-30T11:53:29+08:00"
     },
     {
       "id": "kaohsiung",
@@ -15,7 +15,7 @@
       "url": "https://www.ntbk.gov.tw/Rss/8edee6a2f90d4254a5e8d38c1db38137",
       "status": "ok",
       "count": 215,
-      "lastSuccess": "2026-11-29T11:27:03+08:00"
+      "lastSuccess": "2026-11-30T11:53:29+08:00"
     },
     {
       "id": "mof",
@@ -23,8 +23,8 @@
       "url": "https://www.mof.gov.tw/Rss/384fb3077bb349ea973e7fc6f13b6974",
       "taxOnly": true,
       "status": "ok",
-      "count": 870,
-      "lastSuccess": "2026-11-29T11:27:03+08:00"
+      "count": 858,
+      "lastSuccess": "2026-11-30T11:53:29+08:00"
     },
     {
       "id": "north",
@@ -32,26 +32,65 @@
       "url": "https://www.ntbna.gov.tw/Rss/374fe8c4b18e48c691a6806ac02b9984",
       "status": "ok",
       "count": 177,
-      "lastSuccess": "2026-11-29T11:27:03+08:00"
+      "lastSuccess": "2026-11-30T11:53:29+08:00"
     },
     {
       "id": "south",
       "name": "南區國稅局",
       "url": "https://www.ntbsa.gov.tw/Rss/5e0e49a811b74b50b5a6486d38374285",
       "status": "ok",
-      "count": 69,
-      "lastSuccess": "2026-11-29T11:27:03+08:00"
+      "count": 59,
+      "lastSuccess": "2026-11-30T11:53:29+08:00"
     },
     {
       "id": "taipei",
       "name": "臺北國稅局",
       "url": "https://www.ntbt.gov.tw/Rss/41ae3594197f4f69b47753ce08188516",
       "status": "ok",
-      "count": 282,
-      "lastSuccess": "2026-11-29T11:27:03+08:00"
+      "count": 284,
+      "lastSuccess": "2026-11-30T11:53:29+08:00"
     }
   ],
   "articles": [
+    {
+      "id": "01a49f1b24ed8b080887",
+      "url": "https://www.ntbt.gov.tw/singlehtml/41ae3594197f4f69b47753ce08188516?cntId=dac484dead03467a95bd1b190d3b5997",
+      "title": "採列舉扣除額者，縱使免繳稅仍應辦理綜合所得稅結算申報",
+      "date": "2026-11-29",
+      "source": "臺北國稅局",
+      "sourceId": "taipei",
+      "category": "綜合所得稅",
+      "summary": "財政部臺北國稅局表示，納稅義務人如因採用「列舉扣除額」致計算當年度綜合所得稅時，無應納稅額者，仍應依法辦理綜合所得稅結算申報。 該局說明，依所得稅法第71條第3項規定，納稅義務人全年綜合所得總額不超過當年度規定之免稅額及標準扣除額之合計數者，得免辦理結算申報；但納稅義務人如選擇適用「列舉扣除額」，仍須主動辦理結算申報，始得適用列舉扣除額，如未辦理結算申報，經稽徵機關依同法第17條第2項規定，按「標…",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-11-30T11:53:29+08:00",
+      "contentHash": "9d16df9b4850476c5e7833bfca0bc35b099f24383809cfef2d65ffdd1a715076"
+    },
+    {
+      "id": "e8f1f0cf93de6fd98a13",
+      "url": "https://www.ntbt.gov.tw/singlehtml/41ae3594197f4f69b47753ce08188516?cntId=9055dd8fbcfa438aade2b626b0f28b67",
+      "title": "記帳及報稅代理人請留意！每年24小時專業訓練應按時完成，以免影響執業資格",
+      "date": "2026-11-29",
+      "source": "臺北國稅局",
+      "sourceId": "taipei",
+      "category": "其他稅務",
+      "summary": "財政部臺北國稅局表示，符合資格得繼續執業之記帳及報稅代理人，每年均應完成至少24小時相關專業訓練。提醒記帳及報稅代理人，務必於今（115）年12月31日前完成規定時數，以確保明（116）年繼續執業之資格。 該局說明，依記帳士法第35條規定，記帳士法施行前已從事記帳及報稅代理業務滿3年，且均有報繳該項執行業務所得，自該法施行之日起，得登錄繼續執業，但每年仍須完成至少24小時相關專業訓練。此外，依記帳…",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-11-30T11:53:29+08:00",
+      "contentHash": "b85e272e1951ff952b5b89582b7f44666231c6a9768d8fbd9d35dd64b7c4724f"
+    },
+    {
+      "id": "b7a0ac5d6c0564be7cc2",
+      "url": "https://www.ntbt.gov.tw/singlehtml/41ae3594197f4f69b47753ce08188516?cntId=01084cc6efee43718a7037997463d24c",
+      "title": "營利事業承包工程工期超過1年應按完工比例計算工程損益",
+      "date": "2026-11-29",
+      "source": "臺北國稅局",
+      "sourceId": "taipei",
+      "category": "營利事業所得稅",
+      "summary": "財政部臺北國稅局表示，營利事業承包工程，如果工程期間超過1年，原則上應按「完工比例法」計算各年度的工程收入、成本及損益，只有符合特定情形工程損益確實無法合理估計，才能採「成本回收法」。 該局說明，依營利事業所得稅查核準則第24條規定，營利事業承包工程工期超過1年者，原則上工程損益應採完工比例法計算，並依工程實際執行情形，合理估算各年度完工比例，以認列工程收入及相關成本。但如果有各期應收工程價款無法…",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-11-30T11:53:29+08:00",
+      "contentHash": "ab2fc98d76a19dd11232cf2103c9a6844bb8dcae99d5f683375d9043df07eb55"
+    },
     {
       "id": "99df73aeccc783c0932e",
       "url": "https://www.ntbk.gov.tw/singlehtml/8edee6a2f90d4254a5e8d38c1db38137?cntId=90a40bf60feb48f0b709066acbddd353",
