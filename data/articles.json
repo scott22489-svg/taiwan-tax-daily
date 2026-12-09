@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-08T15:59:28+08:00",
+  "updatedAt": "2026-12-09T15:25:45+08:00",
   "sources": [
     {
       "id": "central",
       "name": "中區國稅局",
       "url": "https://www.ntbca.gov.tw/Rss/3c844e426e9c4b5ebcaaa18694d7e230",
       "status": "ok",
-      "count": 73,
-      "lastSuccess": "2026-12-08T15:59:28+08:00"
+      "count": 74,
+      "lastSuccess": "2026-12-09T15:25:45+08:00"
     },
     {
       "id": "kaohsiung",
@@ -15,7 +15,7 @@
       "url": "https://www.ntbk.gov.tw/Rss/8edee6a2f90d4254a5e8d38c1db38137",
       "status": "ok",
       "count": 215,
-      "lastSuccess": "2026-12-08T15:59:28+08:00"
+      "lastSuccess": "2026-12-09T15:25:45+08:00"
     },
     {
       "id": "mof",
@@ -23,8 +23,8 @@
       "url": "https://www.mof.gov.tw/Rss/384fb3077bb349ea973e7fc6f13b6974",
       "taxOnly": true,
       "status": "ok",
-      "count": 865,
-      "lastSuccess": "2026-12-08T15:59:28+08:00"
+      "count": 863,
+      "lastSuccess": "2026-12-09T15:25:45+08:00"
     },
     {
       "id": "north",
@@ -32,26 +32,52 @@
       "url": "https://www.ntbna.gov.tw/Rss/374fe8c4b18e48c691a6806ac02b9984",
       "status": "ok",
       "count": 179,
-      "lastSuccess": "2026-12-08T15:59:28+08:00"
+      "lastSuccess": "2026-12-09T15:25:45+08:00"
     },
     {
       "id": "south",
       "name": "南區國稅局",
       "url": "https://www.ntbsa.gov.tw/Rss/5e0e49a811b74b50b5a6486d38374285",
       "status": "ok",
-      "count": 68,
-      "lastSuccess": "2026-12-08T15:59:28+08:00"
+      "count": 66,
+      "lastSuccess": "2026-12-09T15:25:45+08:00"
     },
     {
       "id": "taipei",
       "name": "臺北國稅局",
       "url": "https://www.ntbt.gov.tw/Rss/41ae3594197f4f69b47753ce08188516",
       "status": "ok",
-      "count": 292,
-      "lastSuccess": "2026-12-08T15:59:28+08:00"
+      "count": 291,
+      "lastSuccess": "2026-12-09T15:25:45+08:00"
     }
   ],
   "articles": [
+    {
+      "id": "d5b9783e0ecbbeb6b60e",
+      "url": "https://www.ntbca.gov.tw/singlehtml/3c844e426e9c4b5ebcaaa18694d7e230?cntId=7da5943ae4514aa0bb10fa2e38418836",
+      "title": "公司組織營利事業申報交易興建房屋完成後第一次移轉之房地注意事項",
+      "date": "2026-12-08",
+      "source": "中區國稅局",
+      "sourceId": "central",
+      "category": "營利事業所得稅",
+      "summary": "財政部中區國稅局大屯稽徵所表示，依110年7月1日修正施行之所得稅法第24條之5規定，營利事業出售105年1月1日以後取得 之房屋、土地，其房地交易所得採分開計稅、合併報繳為原則，如屬興建房屋完成後第一次移轉之房屋及其坐落基地，則該房地交易所得應併計營利事業所得額課稅。獨資、合夥組織營利事業交易房地，則由獨資資本主或合夥組織合夥人依個人規定申報及課徵所得稅，不計入獨資、合夥組織營利事業之所得額。 …",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-12-09T15:25:45+08:00",
+      "contentHash": "6c06452a5ebef62582fc41837d687d0137a11bdd19edee8b5e4ced7622d9376d"
+    },
+    {
+      "id": "f07fa551b0a2d0dcdfdb",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=67440c0e43514d05bbe3ca29e3154097",
+      "title": "國際商品統一分類制度委員會第73次會議分類決定與分類意見彙編修正案例中譯已上網，歡迎各界參考使用",
+      "date": "2026-12-08",
+      "source": "財政部",
+      "sourceId": "mof",
+      "category": "其他稅務",
+      "summary": "財政部關務署表示，為提升稅則分類資訊的透明度，並加強我國貨品稅則分類與國際標準接軌，本署已完成世界關務組織（WCO）國際商品統一分類制度委員會（HSC）第73次會議通過之分類決定與分類意見彙編修正案例（Classification Decisions／Amendments to the Compendium of Classification Opinions）中譯作業，本次公布分類見解案件計49…",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-12-09T15:25:45+08:00",
+      "contentHash": "9463d8841ef9dcdcf68abb1de5403097cefc38c532566289192d79db1ae2ab70"
+    },
     {
       "id": "874c593685f9c752d233",
       "url": "https://www.ntbt.gov.tw/singlehtml/41ae3594197f4f69b47753ce08188516?cntId=b0234c39354c493b84b5134c4a73f254",
