@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-14T18:24:14+08:00",
+  "updatedAt": "2026-12-16T00:21:54+08:00",
   "sources": [
     {
       "id": "central",
       "name": "中區國稅局",
       "url": "https://www.ntbca.gov.tw/Rss/3c844e426e9c4b5ebcaaa18694d7e230",
       "status": "ok",
-      "count": 79,
-      "lastSuccess": "2026-12-14T18:24:14+08:00"
+      "count": 77,
+      "lastSuccess": "2026-12-16T00:21:54+08:00"
     },
     {
       "id": "kaohsiung",
@@ -15,7 +15,7 @@
       "url": "https://www.ntbk.gov.tw/Rss/8edee6a2f90d4254a5e8d38c1db38137",
       "status": "ok",
       "count": 214,
-      "lastSuccess": "2026-12-14T18:24:14+08:00"
+      "lastSuccess": "2026-12-16T00:21:54+08:00"
     },
     {
       "id": "mof",
@@ -23,35 +23,61 @@
       "url": "https://www.mof.gov.tw/Rss/384fb3077bb349ea973e7fc6f13b6974",
       "taxOnly": true,
       "status": "ok",
-      "count": 865,
-      "lastSuccess": "2026-12-14T18:24:14+08:00"
+      "count": 862,
+      "lastSuccess": "2026-12-16T00:21:54+08:00"
     },
     {
       "id": "north",
       "name": "北區國稅局",
       "url": "https://www.ntbna.gov.tw/Rss/374fe8c4b18e48c691a6806ac02b9984",
       "status": "ok",
-      "count": 179,
-      "lastSuccess": "2026-12-14T18:24:14+08:00"
+      "count": 178,
+      "lastSuccess": "2026-12-16T00:21:54+08:00"
     },
     {
       "id": "south",
       "name": "南區國稅局",
       "url": "https://www.ntbsa.gov.tw/Rss/5e0e49a811b74b50b5a6486d38374285",
       "status": "ok",
-      "count": 69,
-      "lastSuccess": "2026-12-14T18:24:14+08:00"
+      "count": 68,
+      "lastSuccess": "2026-12-16T00:21:54+08:00"
     },
     {
       "id": "taipei",
       "name": "臺北國稅局",
       "url": "https://www.ntbt.gov.tw/Rss/41ae3594197f4f69b47753ce08188516",
       "status": "ok",
-      "count": 291,
-      "lastSuccess": "2026-12-14T18:24:14+08:00"
+      "count": 290,
+      "lastSuccess": "2026-12-16T00:21:54+08:00"
     }
   ],
   "articles": [
+    {
+      "id": "0d1aec2f5142d20fb12c",
+      "url": "https://www.ntbsa.gov.tw/singlehtml/5e0e49a811b74b50b5a6486d38374285?cntId=8a607d6c895448c9948da6683a382525",
+      "title": "機關團體注意！短漏報收入恐影響免稅權益並受罰",
+      "date": "2026-12-14",
+      "source": "南區國稅局",
+      "sourceId": "south",
+      "category": "其他稅務",
+      "summary": "財政部南區國稅局表示，教育、文化、公益、慈善機關或團體（下稱機關團體）若能符合行政院頒定之教育文化公益慈善機關或團體免納所得稅適用標準（下稱免稅適用標準）第2條第1項各款規定，則其本身之所得及附屬作業組織之所得，除銷售貨物或勞務之所得外，均享免納所得稅之優惠。但若有短漏報收入之情形，恐會被視為不符合免稅適用標準第2條第1項第9款會計帳證完備之要件，而遭補稅處罰。 該局進一步表示，免稅適用標準第2條…",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-12-16T00:21:54+08:00",
+      "contentHash": "1b6f3e61666e60fdcbf916fa4a446347eb481a43e6c295970d5361fef7d04599"
+    },
+    {
+      "id": "416aae966a9039f4eec4",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=070959f845e24dfeaa83b77be2ae30fc",
+      "title": "機關團體注意！短漏報收入恐影響免稅權益並受罰",
+      "date": "2026-12-14",
+      "source": "財政部",
+      "sourceId": "mof",
+      "category": "其他稅務",
+      "summary": "財政部南區國稅局表示，教育、文化、公益、慈善機關或團體（下稱機關團體）若能符合行政院頒定之教育文化公益慈善機關或團體免納所得稅適用標準（下稱免稅適用標準）第2條第1項各款規定，則其本身之所得及附屬作業組織之所得，除銷售貨物或勞務之所得外，均享免納所得稅之優惠。但若有短漏報收入之情形，恐會被視為不符合免稅適用標準第2條第1項第9款會計帳證完備之要件，而遭補稅處罰。 該局進一步表示，免稅適用標準第2條…",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-12-16T00:21:54+08:00",
+      "contentHash": "1b6f3e61666e60fdcbf916fa4a446347eb481a43e6c295970d5361fef7d04599"
+    },
     {
       "id": "d1d48e0da35a02ffb798",
       "url": "https://www.ntbt.gov.tw/singlehtml/41ae3594197f4f69b47753ce08188516?cntId=d3ed94ae96364a94aea13024583781d6",
