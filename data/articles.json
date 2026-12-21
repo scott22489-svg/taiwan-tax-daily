@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-20T09:38:28+08:00",
+  "updatedAt": "2026-12-21T09:46:47+08:00",
   "sources": [
     {
       "id": "central",
       "name": "中區國稅局",
       "url": "https://www.ntbca.gov.tw/Rss/3c844e426e9c4b5ebcaaa18694d7e230",
       "status": "ok",
-      "count": 76,
-      "lastSuccess": "2026-12-20T09:38:28+08:00"
+      "count": 75,
+      "lastSuccess": "2026-12-21T09:46:47+08:00"
     },
     {
       "id": "kaohsiung",
       "name": "高雄國稅局",
       "url": "https://www.ntbk.gov.tw/Rss/8edee6a2f90d4254a5e8d38c1db38137",
       "status": "ok",
-      "count": 214,
-      "lastSuccess": "2026-12-20T09:38:28+08:00"
+      "count": 212,
+      "lastSuccess": "2026-12-21T09:46:47+08:00"
     },
     {
       "id": "mof",
@@ -23,8 +23,8 @@
       "url": "https://www.mof.gov.tw/Rss/384fb3077bb349ea973e7fc6f13b6974",
       "taxOnly": true,
       "status": "ok",
-      "count": 864,
-      "lastSuccess": "2026-12-20T09:38:28+08:00"
+      "count": 862,
+      "lastSuccess": "2026-12-21T09:46:47+08:00"
     },
     {
       "id": "north",
@@ -32,15 +32,15 @@
       "url": "https://www.ntbna.gov.tw/Rss/374fe8c4b18e48c691a6806ac02b9984",
       "status": "ok",
       "count": 177,
-      "lastSuccess": "2026-12-20T09:38:28+08:00"
+      "lastSuccess": "2026-12-21T09:46:47+08:00"
     },
     {
       "id": "south",
       "name": "南區國稅局",
       "url": "https://www.ntbsa.gov.tw/Rss/5e0e49a811b74b50b5a6486d38374285",
       "status": "ok",
-      "count": 67,
-      "lastSuccess": "2026-12-20T09:38:28+08:00"
+      "count": 68,
+      "lastSuccess": "2026-12-21T09:46:47+08:00"
     },
     {
       "id": "taipei",
@@ -48,10 +48,23 @@
       "url": "https://www.ntbt.gov.tw/Rss/41ae3594197f4f69b47753ce08188516",
       "status": "ok",
       "count": 291,
-      "lastSuccess": "2026-12-20T09:38:28+08:00"
+      "lastSuccess": "2026-12-21T09:46:47+08:00"
     }
   ],
   "articles": [
+    {
+      "id": "c5003774463c0677ca86",
+      "url": "https://www.ntbsa.gov.tw/singlehtml/5e0e49a811b74b50b5a6486d38374285?cntId=d0f4fe7487934df0a98e63043a665740",
+      "title": "新營國稅局「行動e教室」線上開講！12月23、24日直播各類所得扣（免）繳及股利憑單申報實務",
+      "date": "2026-12-21",
+      "source": "南區國稅局",
+      "sourceId": "south",
+      "category": "其他稅務",
+      "summary": "財政部南區國稅局新營分局為協助扣繳義務人順利完成115年度各類所得扣（免）繳憑單及股利憑單申報，特別規劃「行動e教室」線上講習會，訂於115年12月23日及24日上午9時至12時透過YouTube同步直播，分別針對機關學校及營利事業、記帳業者辦理2場講習，課程內容包括各類所得扣（免）繳實務及網路申報等，歡迎踴躍線上收看。 該分局表示，本次講習會採線上直播方式辦理，12月23日為機關學校專場，12月…",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-12-21T09:46:47+08:00",
+      "contentHash": "2b5da5bd11bc283c2c8f7f409ac21f9cbec70a88e849dc67a8dbc524a90299ff"
+    },
     {
       "id": "d07f5e05170c6a02ac81",
       "url": "https://www.ntbt.gov.tw/singlehtml/41ae3594197f4f69b47753ce08188516?cntId=f7cd5d13f3ca453bb19e2b9e1218931b",
