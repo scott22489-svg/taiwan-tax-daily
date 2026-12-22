@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:46:47+08:00",
+  "updatedAt": "2026-12-22T11:39:15+08:00",
   "sources": [
     {
       "id": "central",
@@ -7,7 +7,7 @@
       "url": "https://www.ntbca.gov.tw/Rss/3c844e426e9c4b5ebcaaa18694d7e230",
       "status": "ok",
       "count": 75,
-      "lastSuccess": "2026-12-21T09:46:47+08:00"
+      "lastSuccess": "2026-12-22T11:39:15+08:00"
     },
     {
       "id": "kaohsiung",
@@ -15,7 +15,7 @@
       "url": "https://www.ntbk.gov.tw/Rss/8edee6a2f90d4254a5e8d38c1db38137",
       "status": "ok",
       "count": 212,
-      "lastSuccess": "2026-12-21T09:46:47+08:00"
+      "lastSuccess": "2026-12-22T11:39:15+08:00"
     },
     {
       "id": "mof",
@@ -23,8 +23,8 @@
       "url": "https://www.mof.gov.tw/Rss/384fb3077bb349ea973e7fc6f13b6974",
       "taxOnly": true,
       "status": "ok",
-      "count": 862,
-      "lastSuccess": "2026-12-21T09:46:47+08:00"
+      "count": 863,
+      "lastSuccess": "2026-12-22T11:39:15+08:00"
     },
     {
       "id": "north",
@@ -32,7 +32,7 @@
       "url": "https://www.ntbna.gov.tw/Rss/374fe8c4b18e48c691a6806ac02b9984",
       "status": "ok",
       "count": 177,
-      "lastSuccess": "2026-12-21T09:46:47+08:00"
+      "lastSuccess": "2026-12-22T11:39:15+08:00"
     },
     {
       "id": "south",
@@ -40,15 +40,15 @@
       "url": "https://www.ntbsa.gov.tw/Rss/5e0e49a811b74b50b5a6486d38374285",
       "status": "ok",
       "count": 68,
-      "lastSuccess": "2026-12-21T09:46:47+08:00"
+      "lastSuccess": "2026-12-22T11:39:15+08:00"
     },
     {
       "id": "taipei",
       "name": "臺北國稅局",
       "url": "https://www.ntbt.gov.tw/Rss/41ae3594197f4f69b47753ce08188516",
       "status": "ok",
-      "count": 291,
-      "lastSuccess": "2026-12-21T09:46:47+08:00"
+      "count": 290,
+      "lastSuccess": "2026-12-22T11:39:15+08:00"
     }
   ],
   "articles": [
@@ -64,6 +64,45 @@
       "summaryType": "官方摘要節錄",
       "firstSeen": "2026-12-21T09:46:47+08:00",
       "contentHash": "2b5da5bd11bc283c2c8f7f409ac21f9cbec70a88e849dc67a8dbc524a90299ff"
+    },
+    {
+      "id": "28e52a371a31a57edf88",
+      "url": "https://www.ntbca.gov.tw/singlehtml/3c844e426e9c4b5ebcaaa18694d7e230?cntId=ac5be4c896cf4706a1f493445207299c",
+      "title": "刻意跨店小額消費「洗發票」，不合常規交易套取獎金，國稅局將依法追回！",
+      "date": "2026-12-21",
+      "source": "中區國稅局",
+      "sourceId": "central",
+      "category": "營業稅",
+      "summary": "財政部中區國稅局臺中分局表示，為防杜民眾以不合常規交易方式刻意取得大量小額統一發票，藉以提高中獎機會，依《統一發票給獎辦法》第15條第2項規定，以不合常規之交易或付款方式，無正當理由取得當期大量小額統一發票，且該期中獎發票達一定張數者，不予給獎；已領取獎金者，所轄主管稽徵機關應具函追回其獎金。 該分局近期查獲一名消費者於短短2個月內取得上千張雲端發票。經分析其消費紀錄發現，該民眾幾乎每日於特定時段…",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-12-22T11:39:15+08:00",
+      "contentHash": "c42ef037ba83ebd345844722be02d9f1246dd95fac982d15664f820c448d1e82"
+    },
+    {
+      "id": "976b6f493272a62e90fe",
+      "url": "https://www.ntbca.gov.tw/singlehtml/3c844e426e9c4b5ebcaaa18694d7e230?cntId=4f31102b0413482887186a65af57037a",
+      "title": "國內公司出售105年1月1日以後取得之房屋、土地，應依持有期間適用稅率計算房地合一所得稅，併同當期營利事業所得稅辦理結算申報，以免遭補稅處罰!",
+      "date": "2026-12-21",
+      "source": "中區國稅局",
+      "sourceId": "central",
+      "category": "房地合一／不動產",
+      "summary": "財政部中區國稅局臺中分局表示，國內公司出售105年1月1日以後取得之房屋、土地，除房屋部分應依法開立統一發票並報繳營業稅外，尚應依所得稅法第24條之5規定，計算房屋、土地交易所得，減除土地漲價總數額後之餘額，按持有期間適用之稅率分開計算應納稅額，並合併當期營利事業所得稅辦理結算申報，以免因漏報而遭補稅處罰。 該分局進一步說明，依所得稅法第24條之5第1項規定，營利事業當年度房屋、土地交易所得或損失…",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-12-22T11:39:15+08:00",
+      "contentHash": "c228d0c92626427a057356ab5e5df312767c83748d818ae3304b9346cf479361"
+    },
+    {
+      "id": "3bd877d1b97cb41badf4",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=f00e0b4cc95046489530ef9b59638b8c",
+      "title": "國內團體海外捐款愛心做公益，扣繳義務不能漏！",
+      "date": "2026-12-21",
+      "source": "財政部",
+      "sourceId": "mof",
+      "category": "綜合所得稅",
+      "summary": "國內教育、文化、公益、慈善機關或團體（下稱國內機關團體）捐贈款項予外國機關團體或個人，除屬國際間發生重大天災、事變等，經主管機關核准的國際人道救（捐）助款項，或符合所得稅法及其他法律規定的免稅項目外，海外受贈者取得的捐款，係屬所得稅法第8條第11款規定在中華民國境內取得之「其他收益」，國內機關團體應依法辦理扣繳及申報。 財政部高雄國稅局進一步說明，國內機關團體捐款給海外機關團體或個人，除符合前述免…",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-12-22T11:39:15+08:00",
+      "contentHash": "f8aa5df95ddbf00813bb0871a10a07682f508c9b82228757c1368e003078c5df"
     },
     {
       "id": "d07f5e05170c6a02ac81",
