@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-22T11:39:15+08:00",
+  "updatedAt": "2026-12-23T11:01:36+08:00",
   "sources": [
     {
       "id": "central",
       "name": "中區國稅局",
       "url": "https://www.ntbca.gov.tw/Rss/3c844e426e9c4b5ebcaaa18694d7e230",
       "status": "ok",
-      "count": 75,
-      "lastSuccess": "2026-12-22T11:39:15+08:00"
+      "count": 73,
+      "lastSuccess": "2026-12-23T11:01:36+08:00"
     },
     {
       "id": "kaohsiung",
@@ -15,7 +15,7 @@
       "url": "https://www.ntbk.gov.tw/Rss/8edee6a2f90d4254a5e8d38c1db38137",
       "status": "ok",
       "count": 212,
-      "lastSuccess": "2026-12-22T11:39:15+08:00"
+      "lastSuccess": "2026-12-23T11:01:36+08:00"
     },
     {
       "id": "mof",
@@ -23,8 +23,8 @@
       "url": "https://www.mof.gov.tw/Rss/384fb3077bb349ea973e7fc6f13b6974",
       "taxOnly": true,
       "status": "ok",
-      "count": 863,
-      "lastSuccess": "2026-12-22T11:39:15+08:00"
+      "count": 861,
+      "lastSuccess": "2026-12-23T11:01:36+08:00"
     },
     {
       "id": "north",
@@ -32,26 +32,78 @@
       "url": "https://www.ntbna.gov.tw/Rss/374fe8c4b18e48c691a6806ac02b9984",
       "status": "ok",
       "count": 177,
-      "lastSuccess": "2026-12-22T11:39:15+08:00"
+      "lastSuccess": "2026-12-23T11:01:36+08:00"
     },
     {
       "id": "south",
       "name": "南區國稅局",
       "url": "https://www.ntbsa.gov.tw/Rss/5e0e49a811b74b50b5a6486d38374285",
       "status": "ok",
-      "count": 68,
-      "lastSuccess": "2026-12-22T11:39:15+08:00"
+      "count": 66,
+      "lastSuccess": "2026-12-23T11:01:36+08:00"
     },
     {
       "id": "taipei",
       "name": "臺北國稅局",
       "url": "https://www.ntbt.gov.tw/Rss/41ae3594197f4f69b47753ce08188516",
       "status": "ok",
-      "count": 290,
-      "lastSuccess": "2026-12-22T11:39:15+08:00"
+      "count": 289,
+      "lastSuccess": "2026-12-23T11:01:36+08:00"
     }
   ],
   "articles": [
+    {
+      "id": "3414ba1a97dac1487a3a",
+      "url": "https://www.ntbsa.gov.tw/singlehtml/5e0e49a811b74b50b5a6486d38374285?cntId=e640a5407f6e4f718d062cad071a7655",
+      "title": "加油不印紙，雲端向前跑！績優加油站出爐",
+      "date": "2026-12-22",
+      "source": "南區國稅局",
+      "sourceId": "south",
+      "category": "營業稅",
+      "summary": "財政部南區國稅局嘉義縣分局為鼓勵加油站業者積極推廣雲端發票，自115年10月1日起至11月30日止，辦理「加油不印紙，雲端向前跑」雲端發票競賽活動。 本次競賽獲獎業者為福懋太保、福懋頂中、統一精工中埔、福懋南亞及台亞嘉義水上等5家加油站，將頒發獎狀及總計3萬元獎金，以肯定業者推廣雲端發票之努力，並期盼藉由標竿示範效應，帶動更多營業人共同響應。 該分局提醒，民眾可下載財政部「統一發票兌獎APP」，申…",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-12-23T11:01:36+08:00",
+      "contentHash": "5343ea6ece3d21725be6f102f85fcc788fca2171edfde61fd0cb623645197627"
+    },
+    {
+      "id": "3e9020e7c573490b5247",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=1f51a60c163e4da1962593911ad4405e",
+      "title": "立法院今（22）日三讀通過「證券交易稅條例第2條之1」修正草案，活絡債券市場",
+      "date": "2026-12-22",
+      "source": "財政部",
+      "sourceId": "mof",
+      "category": "其他稅務",
+      "summary": "今（22）日立法院第11屆第6會期第11次會議三讀通過證券交易稅（下稱證交稅）條例第2條之1修正草案，延長停徵公司債、金融債券（以下合稱債券）及被動式債券ETF受益憑證證交稅施行期間10年至125年12月31日，並自116年1月1日起將主動式債券ETF受益憑證納入停徵範圍，一併停徵至125年12月31日。 財政部說明，債券及被動式債券ETF受益憑證分別自99年1月1日及106年1月1日起停徵證交稅…",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-12-23T11:01:36+08:00",
+      "contentHash": "a9ac759f6c597456e43fe6890b1528ce6b4a47bd7228da1fef0f0d6aad1e38e8"
+    },
+    {
+      "id": "90348297847567243f59",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=186aac3c5cde418f9dd7fd4d060aead2",
+      "title": "財政部賦稅署繼115年9月29日舉辦全球企業最低稅負制（GMT）會計師座談會，今（22）日再邀集產業公會及業者召開座談會進行意見交流",
+      "date": "2026-12-22",
+      "source": "財政部",
+      "sourceId": "mof",
+      "category": "其他稅務",
+      "summary": "經濟合作暨發展組織（OECD）推動全球企業最低稅負制（Global Minimum Tax, GMT），要求合併年收入達7.5億歐元之大型跨國企業集團（MNE），於該集團成員所在租稅管轄區之有效稅率應達15%。 為瞭解我國大型MNE受GMT影響之情形及蒐集各界對我國推動GMT之意見，財政部賦稅署前於115年9月29日舉辦GMT第1場次座談會，邀請中華民國會計師公會全國聯合會及四大會計師事務所參與，…",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-12-23T11:01:36+08:00",
+      "contentHash": "fc2b467b0ddbcd75ce06523ae1e75b98e6f994e5673f5f4ccd856b4f965c23a6"
+    },
+    {
+      "id": "4807ae7f409cc159b12e",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=03ed39a06da7476593a5021c1a6ef115",
+      "title": "業者應於船舶結關前完成出口裝船清表之傳輸，以利如期裝船出口",
+      "date": "2026-12-22",
+      "source": "財政部",
+      "sourceId": "mof",
+      "category": "其他稅務",
+      "summary": "高雄關表示，出口船舶之船長或所屬運輸業者，應於船舶結關前向海關完成傳輸「出口裝船清表」（訊息代號N5262），以透過系統即時掌握貨物裝船及放行情形，降低業者申報錯誤及違規風險，俾確保貨物放行如期順利裝船出口，並可節省處理異常案件所耗費的時間與人力成本。 高雄關進一步說明，「出口裝船清表」是海運出口通關的重要電子申報文件，依運輸工具進出口通關管理辦法第42條之1第1項規定，應由船長或所屬運輸業者於船…",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-12-23T11:01:36+08:00",
+      "contentHash": "e8f5f71d1a0da75e8e726664655820de72ed423d8947e47566a55fa4d05d5d89"
+    },
     {
       "id": "c5003774463c0677ca86",
       "url": "https://www.ntbsa.gov.tw/singlehtml/5e0e49a811b74b50b5a6486d38374285?cntId=d0f4fe7487934df0a98e63043a665740",
