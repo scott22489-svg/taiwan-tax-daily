@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-23T11:01:36+08:00",
+  "updatedAt": "2026-12-24T10:59:38+08:00",
   "sources": [
     {
       "id": "central",
       "name": "中區國稅局",
       "url": "https://www.ntbca.gov.tw/Rss/3c844e426e9c4b5ebcaaa18694d7e230",
       "status": "ok",
-      "count": 73,
-      "lastSuccess": "2026-12-23T11:01:36+08:00"
+      "count": 72,
+      "lastSuccess": "2026-12-24T10:59:38+08:00"
     },
     {
       "id": "kaohsiung",
@@ -15,7 +15,7 @@
       "url": "https://www.ntbk.gov.tw/Rss/8edee6a2f90d4254a5e8d38c1db38137",
       "status": "ok",
       "count": 212,
-      "lastSuccess": "2026-12-23T11:01:36+08:00"
+      "lastSuccess": "2026-12-24T10:59:38+08:00"
     },
     {
       "id": "mof",
@@ -23,16 +23,16 @@
       "url": "https://www.mof.gov.tw/Rss/384fb3077bb349ea973e7fc6f13b6974",
       "taxOnly": true,
       "status": "ok",
-      "count": 861,
-      "lastSuccess": "2026-12-23T11:01:36+08:00"
+      "count": 862,
+      "lastSuccess": "2026-12-24T10:59:38+08:00"
     },
     {
       "id": "north",
       "name": "北區國稅局",
       "url": "https://www.ntbna.gov.tw/Rss/374fe8c4b18e48c691a6806ac02b9984",
       "status": "ok",
-      "count": 177,
-      "lastSuccess": "2026-12-23T11:01:36+08:00"
+      "count": 178,
+      "lastSuccess": "2026-12-24T10:59:38+08:00"
     },
     {
       "id": "south",
@@ -40,18 +40,44 @@
       "url": "https://www.ntbsa.gov.tw/Rss/5e0e49a811b74b50b5a6486d38374285",
       "status": "ok",
       "count": 66,
-      "lastSuccess": "2026-12-23T11:01:36+08:00"
+      "lastSuccess": "2026-12-24T10:59:38+08:00"
     },
     {
       "id": "taipei",
       "name": "臺北國稅局",
       "url": "https://www.ntbt.gov.tw/Rss/41ae3594197f4f69b47753ce08188516",
       "status": "ok",
-      "count": 289,
-      "lastSuccess": "2026-12-23T11:01:36+08:00"
+      "count": 288,
+      "lastSuccess": "2026-12-24T10:59:38+08:00"
     }
   ],
   "articles": [
+    {
+      "id": "36eea7ad511d485432ba",
+      "url": "https://www.ntbna.gov.tw/singlehtml/374fe8c4b18e48c691a6806ac02b9984?cntId=0e1cc5926aef4061b4881e39f7d4ce05",
+      "title": "出售房地即使虧損也別忘了申報房地合一所得稅",
+      "date": "2026-12-23",
+      "source": "北區國稅局",
+      "sourceId": "north",
+      "category": "房地合一／不動產",
+      "summary": "財政部北區國稅局表示，個人房地合一所得稅制自105年施行以來，常有民眾誤認出售屬個人房地合一所得稅課稅範圍的房地發生虧損，就不須辦理房地合一所得稅申報，而遭受處罰。 該局說明，屬個人房地合一所得稅課稅範圍的房地交易所得或損失，不論有無應納稅額，皆應依所得稅法第14條之5規定，於完成所有權移轉登記日之次日起算30日內自行填具申報書，並檢附契約書影本及其他有關文件，向申報時戶籍所在地國稅局辦理申報；其…",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-12-24T10:59:38+08:00",
+      "contentHash": "51a8bbf026d22da5ab02e923e2ba77aaf8bfae6aa35b0dc49cf909f3c5f9090a"
+    },
+    {
+      "id": "f6346327a8c1dc8e109f",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=2bcf9991294545bcbf0558382a1b9864",
+      "title": "出售房地即使虧損也別忘了申報房地合一所得稅",
+      "date": "2026-12-23",
+      "source": "財政部",
+      "sourceId": "mof",
+      "category": "房地合一／不動產",
+      "summary": "財政部北區國稅局表示，個人房地合一所得稅制自105年施行以來，常有民眾誤認出售屬個人房地合一所得稅課稅範圍的房地發生虧損，就不須辦理房地合一所得稅申報，而遭受處罰。 該局說明，屬個人房地合一所得稅課稅範圍的房地交易所得或損失，不論有無應納稅額，皆應依所得稅法第14條之5規定，於完成所有權移轉登記日之次日起算30日內自行填具申報書，並檢附契約書影本及其他有關文件，向申報時戶籍所在地國稅局辦理申報；其…",
+      "summaryType": "官方摘要節錄",
+      "firstSeen": "2026-12-24T10:59:38+08:00",
+      "contentHash": "51a8bbf026d22da5ab02e923e2ba77aaf8bfae6aa35b0dc49cf909f3c5f9090a"
+    },
     {
       "id": "3414ba1a97dac1487a3a",
       "url": "https://www.ntbsa.gov.tw/singlehtml/5e0e49a811b74b50b5a6486d38374285?cntId=e640a5407f6e4f718d062cad071a7655",
